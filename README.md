@@ -1,23 +1,28 @@
 # Overview
 
-{Important!  Do not say in this section that this is college assignment.  Talk about what you are trying to accomplish as a software engineer to further your learning.}
+This project is a simple C# console application that displays messages in the terminal. The software demonstrates the basic structure of a C# program, including the use of classes, methods, and console output.
 
-{Provide a description of your software}
+The purpose of creating this software is to strengthen my understanding of C# programming fundamentals and practice building, running, and documenting a simple application. This project provides a foundation for developing more advanced software applications using C# and .NET ecosystem.
 
-{Describe your purpose for creating this software.}
-
-{Provide a link to your YouTube demonstration.  It should be a one minute demo of the software running and a walkthrough of the code.}
+A short demonstration of the application running can be shared in a YouTube video walkthrough.
 
 [Software Demo Video](http://youtube.link.goes.here)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+The software was developed using the following tools:
 
-{Describe the programming language that you used}
+* Visual Studio Code: code editor used for writing and managing the C# source code
+* .NET10.0 SDK: software development kit used to create, build, and run the C# console application
+* C# extension for Visual Studio Code: extension that provides features such as syntax highlighting, code completion, debugging support, project management for C# development
+
+The programming language used for this project is C#. 
+
+C# is a modern, object-oriented programming language coomonly used for building desktop applications, web applications, games, and cloud-based software using the .NET platform
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-* [Web Site Name](http://url.link.goes.here)
-* [Web Site Name](http://url.link.goes.here)
+Helpful resources for this project include:
+* [Microsoft C# Documentation](https://learn.microsoft.com/en-us/dotnet/csharp/)
+* [Microsoft .NET Documentation](https://learn.microsoft.com/en-us/dotnet/)
+* [Visual Studio Code C# Documentation](https://code.visualstudio.com/docs/languages/csharp)
