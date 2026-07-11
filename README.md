@@ -4,10 +4,6 @@ This project is a simple C# console application that displays messages in the te
 
 The purpose of creating this software is to strengthen my understanding of C# programming fundamentals and practice building, running, and documenting a simple application. This project provides a foundation for developing more advanced software applications using C# and .NET ecosystem.
 
-A short demonstration of the application running can be shared in a YouTube video walkthrough.
-
-[Software Demo Video](http://youtube.link.goes.here)
-
 # Development Environment
 
 The software was developed using the following tools:
