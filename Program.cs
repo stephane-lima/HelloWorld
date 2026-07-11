@@ -2,7 +2,7 @@
 // including the Console class used for displaying output.
 using System;
 
-// Define the Program class that contains code for this application
+// Define the Program class that contains the code for this application
 class Program
 {
     // The Main method is entry point of the application.
